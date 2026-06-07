@@ -1,0 +1,14 @@
+# ZKP-RBAC Python Dependencies
+# Install: pip install -r requirements.txt
+
+# Web framework
+flask==3.0.3
+
+# Rate limiting - protect against brute-force and flood attacks
+flask-limiter==3.8.0
+
+# Load environment variables from .env file
+python-dotenv==1.0.1
+
+# Production WSGI server
+gunicorn==22.0.0

@@ -1,0 +1,18 @@
+# Environment variables — chứa secret keys, KHÔNG commit vào Git
+.env
+
+# File tạm proof/public được tạo khi verify ZK proof
+outputs/proof_*.json
+outputs/public_*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules (nặng, có thể tái tạo bằng npm install)
+node_modules/
+
+# employees_*.json KHÔNG nên có trong Git vì chứa thông tin nhân sự.
+# Dữ liệu này chỉ dùng khi setup lần đầu, sau đó xóa đi.
+employees/employees_*.json
